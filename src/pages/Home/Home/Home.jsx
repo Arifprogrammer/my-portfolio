@@ -4,7 +4,7 @@ import Banner from "../Banner/Banner";
 import ProjectsContainer from "../ProjectsContainer/ProjectsContainer";
 import { useEffect } from "react";
 import Contact from "../Contact/Contact";
-import ErrorPage from "../../Errorpage/Errorpage";
+import ErrorPage from "../../ErrorPage/ErrorPage";
 
 const Home = () => {
   const { sectionId } = useParams();
